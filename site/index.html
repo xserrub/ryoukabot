@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ryouka - security and moderation bot for Discord</title>
+<meta name="description" content="Ryouka is a Discord bot for security, moderation, music and server tools.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Ryouka</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#commands">Commands</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>Security and moderation for your Discord server</h1>
+    <p class="lead">Anti-nuke protection, moderation, music, voice tools and more. One bot, <span id="count">100+</span> commands.</p>
+    <div class="cta">
+      <a class="btn primary" href="#commands">Browse commands</a>
+      <a class="btn" href="#features">See features</a>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="wrap section">
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Security</h3><p>Anti-nuke, anti-raid, anti-spam and automod, with a restore command that brings back deleted channels and roles.</p></div>
+    <div class="card"><h3>Moderation</h3><p>Ban, kick, timeout, jail, warnings, purge and lockdown, with clear logs.</p></div>
+    <div class="card"><h3>Music</h3><p>Play, queue and control music in your voice channels.</p></div>
+    <div class="card"><h3>Voice and channels</h3><p>Voice mute, deafen and drag, plus lock, unlock and slowmode for channels.</p></div>
+    <div class="card"><h3>Welcome and tickets</h3><p>Welcome, leave and boost messages, and a button that opens private support tickets.</p></div>
+    <div class="card"><h3>Customize</h3><p>Set your own prefix and the bot's profile for your server.</p></div>
+  </div>
+</section>
+
+<section id="commands" class="wrap section">
+  <h2>Commands</h2>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search commands" aria-label="Search commands">
+    <div id="tabs" class="tabs"></div>
+  </div>
+  <div id="list" class="list"></div>
+  <p id="empty" class="muted" hidden>No commands match.</p>
+</section>
+
+<section id="faq" class="wrap section">
+  <h2>FAQ</h2>
+  <details><summary>How do I see every command in Discord?</summary><p>Run the help command in your server.</p></details>
+  <details><summary>Who can turn on anti-nuke?</summary><p>Only the server owner can enable or disable it.</p></details>
+  <details><summary>Can I change the prefix?</summary><p>Yes. Use the prefix command to set your own.</p></details>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">Ryouka. Not affiliated with Discord.</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,552 @@
+[
+ {
+  "name": "help",
+  "desc": "Show every command with how to use it",
+  "cat": "Utility"
+ },
+ {
+  "name": "antinuke",
+  "desc": "Show anti nuke status and settings",
+  "cat": "Security"
+ },
+ {
+  "name": "antinuke enable",
+  "desc": "Turn anti nuke on (server owner only)",
+  "cat": "Security"
+ },
+ {
+  "name": "restore",
+  "desc": "Bring back every deleted channel and role from the saved copy",
+  "cat": "Security"
+ },
+ {
+  "name": "antinuke disable",
+  "desc": "Turn anti nuke off (server owner only)",
+  "cat": "Security"
+ },
+ {
+  "name": "antinuke set",
+  "desc": "Set how many actions in how many seconds trigger it",
+  "cat": "Security"
+ },
+ {
+  "name": "whitelist",
+  "desc": "Show the users and bots anti nuke ignores",
+  "cat": "Security"
+ },
+ {
+  "name": "whitelist add",
+  "desc": "Add a user or bot to the trusted list",
+  "cat": "Security"
+ },
+ {
+  "name": "whitelist remove",
+  "desc": "Remove a user or bot from the trusted list",
+  "cat": "Security"
+ },
+ {
+  "name": "antispam",
+  "desc": "Set how many messages count as spam and the timeout",
+  "cat": "Security"
+ },
+ {
+  "name": "antiraid",
+  "desc": "Set how many joins count as a raid and what happens",
+  "cat": "Security"
+ },
+ {
+  "name": "automod",
+  "desc": "Turn link, invite, mention and zalgo filters on or off",
+  "cat": "Security"
+ },
+ {
+  "name": "logchannel",
+  "desc": "Choose the channel where security logs go",
+  "cat": "Security"
+ },
+ {
+  "name": "ban",
+  "desc": "Ban a user and show the reason",
+  "cat": "Moderation"
+ },
+ {
+  "name": "unban",
+  "desc": "Unban a user by ID or name",
+  "cat": "Moderation"
+ },
+ {
+  "name": "kick",
+  "desc": "Kick a member and show the reason",
+  "cat": "Moderation"
+ },
+ {
+  "name": "timeout",
+  "desc": "Mute a member for a number of minutes",
+  "cat": "Moderation"
+ },
+ {
+  "name": "untimeout",
+  "desc": "End a member's timeout early",
+  "cat": "Moderation"
+ },
+ {
+  "name": "purge",
+  "desc": "Delete the last messages in this channel",
+  "cat": "Moderation"
+ },
+ {
+  "name": "jail",
+  "desc": "Take away a member's roles and hide the server",
+  "cat": "Moderation"
+ },
+ {
+  "name": "unjail",
+  "desc": "Give a jailed member their roles back",
+  "cat": "Moderation"
+ },
+ {
+  "name": "role",
+  "desc": "Give a role to a member",
+  "cat": "Moderation"
+ },
+ {
+  "name": "unrole",
+  "desc": "Take a role from a member",
+  "cat": "Moderation"
+ },
+ {
+  "name": "nick",
+  "desc": "Change a member's nickname",
+  "cat": "Moderation"
+ },
+ {
+  "name": "lock",
+  "desc": "Stop everyone from sending messages here",
+  "cat": "Channel"
+ },
+ {
+  "name": "unlock",
+  "desc": "Let everyone send messages here again",
+  "cat": "Channel"
+ },
+ {
+  "name": "slow",
+  "desc": "Set slowmode in seconds for this channel",
+  "cat": "Channel"
+ },
+ {
+  "name": "unslow",
+  "desc": "Turn slowmode off in this channel",
+  "cat": "Channel"
+ },
+ {
+  "name": "vmute",
+  "desc": "Mute a member in voice",
+  "cat": "Voice"
+ },
+ {
+  "name": "vunmute",
+  "desc": "Unmute a member in voice",
+  "cat": "Voice"
+ },
+ {
+  "name": "deafen",
+  "desc": "Deafen a member in voice",
+  "cat": "Voice"
+ },
+ {
+  "name": "undeafen",
+  "desc": "Undeafen a member in voice",
+  "cat": "Voice"
+ },
+ {
+  "name": "drag",
+  "desc": "Pull a member into your voice channel",
+  "cat": "Voice"
+ },
+ {
+  "name": "say",
+  "desc": "Make the bot post an embed in this channel",
+  "cat": "Utility"
+ },
+ {
+  "name": "announce",
+  "desc": "Post an announcement embed in a channel",
+  "cat": "Utility"
+ },
+ {
+  "name": "ping",
+  "desc": "Show the bot ping",
+  "cat": "Utility"
+ },
+ {
+  "name": "afk",
+  "desc": "afk",
+  "cat": "Utility"
+ },
+ {
+  "name": "snipe",
+  "desc": "Show the last deleted message in this channel",
+  "cat": "Utility"
+ },
+ {
+  "name": "clearsnipe",
+  "desc": "Remove the saved deleted message",
+  "cat": "Utility"
+ },
+ {
+  "name": "serverinfo",
+  "desc": "Show server details",
+  "cat": "Utility"
+ },
+ {
+  "name": "userinfo",
+  "desc": "Show details about a member",
+  "cat": "Utility"
+ },
+ {
+  "name": "avatar",
+  "desc": "Show a member's avatar",
+  "cat": "Utility"
+ },
+ {
+  "name": "instagram",
+  "desc": "Look up an Instagram profile",
+  "cat": "Utility"
+ },
+ {
+  "name": "steal",
+  "desc": "Steal an emoji or sticker. Send the emoji, or reply to a message that has it",
+  "cat": "Utility"
+ },
+ {
+  "name": "prefix",
+  "desc": "Show the server prefix",
+  "cat": "Customize"
+ },
+ {
+  "name": "prefix set",
+  "desc": "Change the server prefix",
+  "cat": "Customize"
+ },
+ {
+  "name": "selfprefix",
+  "desc": "Show your personal prefix",
+  "cat": "Customize"
+ },
+ {
+  "name": "selfprefix set",
+  "desc": "Set your personal prefix",
+  "cat": "Customize"
+ },
+ {
+  "name": "selfprefix reset",
+  "desc": "Remove your personal prefix",
+  "cat": "Customize"
+ },
+ {
+  "name": "botprofile",
+  "desc": "Change my avatar, banner and bio in this server",
+  "cat": "Customize"
+ },
+ {
+  "name": "botprofile avatar",
+  "desc": "Set my avatar for this server",
+  "cat": "Customize"
+ },
+ {
+  "name": "botprofile banner",
+  "desc": "Set my banner for this server",
+  "cat": "Customize"
+ },
+ {
+  "name": "botprofile bio",
+  "desc": "Set my bio for this server",
+  "cat": "Customize"
+ },
+ {
+  "name": "botprofile reset",
+  "desc": "Restore the default profile",
+  "cat": "Customize"
+ },
+ {
+  "name": "group",
+  "desc": "",
+  "cat": "Utility"
+ },
+ {
+  "name": "group channel",
+  "desc": "",
+  "cat": "Utility"
+ },
+ {
+  "name": "group message",
+  "desc": "",
+  "cat": "Utility"
+ },
+ {
+  "name": "autoreact",
+  "desc": "Auto react in channels",
+  "cat": "Features"
+ },
+ {
+  "name": "autoreact add",
+  "desc": "React to every message in a channel",
+  "cat": "Features"
+ },
+ {
+  "name": "autoreact remove",
+  "desc": "Stop reacting in a channel",
+  "cat": "Features"
+ },
+ {
+  "name": "autoresponse",
+  "desc": "Auto responses",
+  "cat": "Features"
+ },
+ {
+  "name": "autoresponse add",
+  "desc": "Add one. Quote multi-word triggers",
+  "cat": "Features"
+ },
+ {
+  "name": "autoresponse remove",
+  "desc": "Delete a trigger",
+  "cat": "Features"
+ },
+ {
+  "name": "swear",
+  "desc": "Swear counter",
+  "cat": "Features"
+ },
+ {
+  "name": "swear top",
+  "desc": "Swear leaderboard",
+  "cat": "Features"
+ },
+ {
+  "name": "swear logs",
+  "desc": "Set the swear log channel",
+  "cat": "Features"
+ },
+ {
+  "name": "swear automod",
+  "desc": "Delete swears, time out after N messages (0 = never)",
+  "cat": "Features"
+ },
+ {
+  "name": "swear word",
+  "desc": "Add or remove a filtered word",
+  "cat": "Features"
+ },
+ {
+  "name": "level",
+  "desc": "Level system",
+  "cat": "Features"
+ },
+ {
+  "name": "level top",
+  "desc": "XP leaderboard",
+  "cat": "Features"
+ },
+ {
+  "name": "level setup",
+  "desc": "Turn levels on/off and pick a level-up channel",
+  "cat": "Features"
+ },
+ {
+  "name": "level reward",
+  "desc": "Give a role at a level",
+  "cat": "Features"
+ },
+ {
+  "name": "ticket",
+  "desc": "Post the ticket panel here",
+  "cat": "Features"
+ },
+ {
+  "name": "staff",
+  "desc": "Who can handle tickets",
+  "cat": "Features"
+ },
+ {
+  "name": "staff add",
+  "desc": "Add a user or role as ticket staff",
+  "cat": "Features"
+ },
+ {
+  "name": "staff remove",
+  "desc": "Remove a user or role from ticket staff",
+  "cat": "Features"
+ },
+ {
+  "name": "poll",
+  "desc": "Poll: \"question\" option1 | option2 | ...",
+  "cat": "Features"
+ },
+ {
+  "name": "botlog",
+  "desc": "Set the join/leave log channel (bot owner)",
+  "cat": "Features"
+ },
+ {
+  "name": "servers",
+  "desc": "List my servers (bot owner)",
+  "cat": "Features"
+ },
+ {
+  "name": "leaveserver",
+  "desc": "Make me leave a server (bot owner)",
+  "cat": "Features"
+ },
+ {
+  "name": "remind",
+  "desc": "Remind you later: remind 10 drink water (minutes, lost on restart)",
+  "cat": "Features"
+ },
+ {
+  "name": "choose",
+  "desc": "Pick one: choose a | b | c",
+  "cat": "Features"
+ },
+ {
+  "name": "roll",
+  "desc": "Roll a die",
+  "cat": "Features"
+ },
+ {
+  "name": "coinflip",
+  "desc": "Flip a coin",
+  "cat": "Features"
+ },
+ {
+  "name": "warn",
+  "desc": "Warn a member",
+  "cat": "Features"
+ },
+ {
+  "name": "warnings",
+  "desc": "Show a member's warnings",
+  "cat": "Features"
+ },
+ {
+  "name": "clearwarns",
+  "desc": "Clear a member's warnings",
+  "cat": "Features"
+ },
+ {
+  "name": "massban",
+  "desc": "Ban many user IDs at once (raid cleanup)",
+  "cat": "Features"
+ },
+ {
+  "name": "purgeuser",
+  "desc": "Delete recent messages from one member",
+  "cat": "Features"
+ },
+ {
+  "name": "lockdown",
+  "desc": "Lock every channel (raid emergency)",
+  "cat": "Features"
+ },
+ {
+  "name": "unlockdown",
+  "desc": "Unlock every channel",
+  "cat": "Features"
+ },
+ {
+  "name": "tempban",
+  "desc": "Ban for a set time, then unban. Example: tempban @user 1d spam",
+  "cat": "Music"
+ },
+ {
+  "name": "banlist",
+  "desc": "Show the first 20 banned users and why",
+  "cat": "Music"
+ },
+ {
+  "name": "baninfo",
+  "desc": "Show why one user was banned",
+  "cat": "Music"
+ },
+ {
+  "name": "resetnick",
+  "desc": "Reset a member's nickname",
+  "cat": "Music"
+ },
+ {
+  "name": "moveall",
+  "desc": "Move everyone from your voice channel to another one",
+  "cat": "Music"
+ },
+ {
+  "name": "dmall",
+  "desc": "DM every member 1 to 3 times (bot owner only)",
+  "cat": "Music"
+ },
+ {
+  "name": "dmallstop",
+  "desc": "Stop a running dmall (bot owner only)",
+  "cat": "Music"
+ },
+ {
+  "name": "uptime",
+  "desc": "How long the bot has been online",
+  "cat": "Music"
+ },
+ {
+  "name": "botinfo",
+  "desc": "Servers, members and versions",
+  "cat": "Music"
+ },
+ {
+  "name": "invite",
+  "desc": "Get the link to add me to a server",
+  "cat": "Music"
+ },
+ {
+  "name": "banner",
+  "desc": "Show someone's profile banner",
+  "cat": "Music"
+ },
+ {
+  "name": "play",
+  "desc": "Play a YouTube link or search words in your voice channel",
+  "cat": "Music"
+ },
+ {
+  "name": "skip",
+  "desc": "Skip the song that is playing",
+  "cat": "Music"
+ },
+ {
+  "name": "stop",
+  "desc": "Stop the music and clear the queue",
+  "cat": "Music"
+ },
+ {
+  "name": "pause",
+  "desc": "Pause the music",
+  "cat": "Music"
+ },
+ {
+  "name": "resume",
+  "desc": "Continue the music",
+  "cat": "Music"
+ },
+ {
+  "name": "queue",
+  "desc": "Show the song queue",
+  "cat": "Music"
+ },
+ {
+  "name": "nowplaying",
+  "desc": "Show the song that is playing",
+  "cat": "Music"
+ },
+ {
+  "name": "shuffle",
+  "desc": "Shuffle the queue",
+  "cat": "Music"
+ }
+]
